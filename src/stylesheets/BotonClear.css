@@ -1,0 +1,41 @@
+.boton-clear {
+    height: 80px;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.6em;
+    background-color: #ac0246;
+    color: #ffffff;
+    border-radius: 25px;
+    border: 2px solid #ffffff;
+    margin-top: 8px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.boton-clear:hover {
+    background-color: #ebbb00;
+}
+
+@media (max-width: 1024px) {
+
+  .boton-clear {
+    height: 50px;
+  }
+}
+
+@media (max-width: 780px) {
+
+  .boton-clear {
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .boton-clear {
+    height: 60px;
+  }
+}
